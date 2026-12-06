@@ -27,7 +27,7 @@ O modelo de linguagem **não faz conta e não inventa número**. Ele apenas esco
 
 | Painel | Chat com os dados |
 |:---:|:---:|
-| ![Painel](docs/painel.png) | ![Chat](docs/chat.png) |
+| ![Painel](painel.png) | ![Chat](chat.png) |
 
 ---
 
