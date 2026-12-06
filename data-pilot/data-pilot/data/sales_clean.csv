@@ -1,0 +1,801 @@
+order_id;order_date;customer_id;city;category;product;quantity;unit_price;status;revenue
+1;2025-01-13;190;Belo Horizonte;Eletronicos;Eletronicos-8;2;547,68;concluido;1095,36
+2;2025-10-30;109;São Paulo;Eletronicos;Eletronicos-1;1;773,12;concluido;773,12
+3;2025-10-15;51;Recife;Eletronicos;Eletronicos-14;2;1430,25;concluido;2860,5
+4;2025-03-23;179;Curitiba;Eletronicos;Eletronicos-11;3;593,12;concluido;1779,3600000000001
+5;2025-02-17;98;São Paulo;Eletronicos;Eletronicos-12;3;1870,62;concluido;5611,86
+6;2025-10-02;32;Curitiba;Esportes;Esportes-3;5;240,57;cancelado;1202,85
+7;2025-10-23;50;São Paulo;Casa;Casa-2;2;709,38;concluido;1418,76
+8;2025-02-21;98;Belo Horizonte;Moda;Moda-15;3;98,56;concluido;295,68
+9;2025-12-10;69;São Paulo;Moda;Moda-20;2;232,29;concluido;464,58
+10;2025-08-25;98;Belo Horizonte;Moda;Moda-18;2;286,46;concluido;572,92
+11;2025-01-17;207;Belo Horizonte;Moda;Moda-13;3;63,83;cancelado;191,49
+12;2025-04-19;168;Curitiba;Casa;Casa-13;4;180,01;concluido;720,04
+13;2025-10-15;138;Belo Horizonte;Moda;Moda-19;4;363,22;concluido;1452,88
+14;2025-04-23;36;Recife;Casa;Casa-16;1;694,86;concluido;694,86
+15;2025-11-18;41;Curitiba;Moda;Moda-20;1;178,52;cancelado;178,52
+16;2025-09-28;65;Recife;Esportes;Esportes-1;1;493,11;concluido;493,11
+17;2025-11-25;88;São Paulo;Casa;Casa-10;4;192,85;concluido;771,4
+18;2025-09-14;196;Rio De Janeiro;Casa;Casa-17;1;791,24;concluido;791,24
+19;2025-03-20;96;Rio De Janeiro;Moda;Moda-18;5;370,66;cancelado;1853,3000000000002
+20;2025-09-08;5;São Paulo;Casa;Casa-12;3;261,14;concluido;783,42
+21;2025-02-13;188;Curitiba;Eletronicos;Eletronicos-3;5;2332,63;concluido;11663,150000000001
+22;2025-10-09;43;Belo Horizonte;Esportes;Esportes-17;5;325,04;concluido;1625,2
+23;2025-06-09;103;Belo Horizonte;Moda;Moda-15;5;202,54;concluido;1012,6999999999999
+24;2025-02-02;87;São Paulo;Moda;Moda-19;5;122,84;concluido;614,2
+25;2025-02-06;182;São Paulo;Eletronicos;Eletronicos-8;1;2730,45;concluido;2730,45
+26;2025-09-21;61;Belo Horizonte;Eletronicos;Eletronicos-16;2;1686,82;pendente;3373,64
+27;2025-05-05;201;Curitiba;Esportes;Esportes-14;2;111,31;cancelado;222,62
+28;2025-07-01;109;Curitiba;Esportes;Esportes-15;1;487,69;cancelado;487,69
+29;2025-02-01;104;Belo Horizonte;Eletronicos;Eletronicos-4;2;696,03;concluido;1392,06
+30;2025-03-13;109;Rio De Janeiro;Esportes;Esportes-9;4;212,37;concluido;849,48
+31;2025-10-09;26;São Paulo;Esportes;Esportes-18;1;679,85;concluido;679,85
+32;2025-07-28;125;Curitiba;Moda;Moda-7;4;364,88;concluido;1459,52
+33;2025-01-02;100;Belo Horizonte;Esportes;Esportes-15;3;324,95;pendente;974,8499999999999
+34;2025-03-21;49;Belo Horizonte;Esportes;Esportes-7;1;426,47;concluido;426,47
+35;2025-06-10;15;São Paulo;Eletronicos;Eletronicos-19;4;1583,12;concluido;6332,48
+36;2025-01-30;246;Recife;Moda;Moda-3;2;64,67;concluido;129,34
+37;2025-07-26;31;Recife;Moda;Moda-8;5;254,03;cancelado;1270,15
+38;2025-08-03;169;Recife;Eletronicos;Eletronicos-19;5;1051,65;concluido;5258,25
+39;2025-12-09;184;Belo Horizonte;Moda;Moda-8;3;182,48;cancelado;547,4399999999999
+40;2025-08-23;81;São Paulo;Casa;Casa-1;4;581,77;cancelado;2327,08
+41;2025-02-07;138;Rio De Janeiro;Eletronicos;Eletronicos-17;3;527,5;concluido;1582,5
+42;2025-05-06;95;Belo Horizonte;Eletronicos;Eletronicos-6;4;2526,17;pendente;10104,68
+43;2025-11-10;207;Recife;Casa;Casa-1;5;311,48;cancelado;1557,4
+44;2025-03-10;68;São Paulo;Eletronicos;Eletronicos-4;5;593,03;concluido;2965,1499999999996
+45;2025-06-25;53;Belo Horizonte;Moda;Moda-17;4;130,4;concluido;521,6
+46;2025-11-21;109;Belo Horizonte;Eletronicos;Eletronicos-2;1;1100,64;concluido;1100,64
+47;2025-03-24;190;Curitiba;Casa;Casa-18;4;531,16;concluido;2124,64
+48;2025-12-20;232;Rio De Janeiro;Eletronicos;Eletronicos-18;1;2528,6;cancelado;2528,6
+49;2025-08-09;33;São Paulo;Moda;Moda-10;3;363,63;concluido;1090,8899999999999
+50;2025-04-18;175;Rio De Janeiro;Casa;Casa-4;3;715,3;concluido;2145,8999999999996
+51;2025-05-02;222;Rio De Janeiro;Moda;Moda-6;4;48,92;pendente;195,68
+52;2025-07-30;206;Rio De Janeiro;Casa;Casa-9;2;721,39;concluido;1442,78
+53;2025-01-20;220;Curitiba;Esportes;Esportes-8;2;580,78;concluido;1161,56
+54;2025-06-06;211;Rio De Janeiro;Casa;Casa-8;1;614,43;concluido;614,43
+55;2025-05-23;222;São Paulo;Casa;Casa-9;3;598,84;concluido;1796,52
+56;2025-01-15;30;Belo Horizonte;Casa;Casa-6;5;868,53;concluido;4342,65
+57;2025-02-25;153;Curitiba;Eletronicos;Eletronicos-12;3;1393,72;concluido;4181,16
+58;2025-07-17;231;Recife;Eletronicos;Eletronicos-7;3;276,5;concluido;829,5
+59;2025-09-24;237;Recife;Eletronicos;Eletronicos-7;3;1379,2;cancelado;4137,6
+60;2025-11-16;81;São Paulo;Casa;Casa-10;5;319,8;concluido;1599,0
+61;2025-07-26;179;Belo Horizonte;Casa;Casa-18;2;221,15;cancelado;442,3
+62;2025-12-13;192;Rio De Janeiro;Esportes;Esportes-20;5;245,62;concluido;1228,1
+63;2025-06-05;74;Rio De Janeiro;Eletronicos;Eletronicos-14;5;1878,99;concluido;9394,95
+64;2025-08-15;114;Rio De Janeiro;Esportes;Esportes-17;4;565,93;pendente;2263,72
+65;2025-12-04;22;Belo Horizonte;Moda;Moda-17;5;160,67;concluido;803,3499999999999
+66;2025-04-26;207;Rio De Janeiro;Casa;Casa-5;1;98,82;concluido;98,82
+67;2025-08-22;107;Recife;Eletronicos;Eletronicos-7;4;1558,97;concluido;6235,88
+68;2025-12-02;177;São Paulo;Moda;Moda-4;4;118,78;pendente;475,12
+69;2025-01-26;143;Rio De Janeiro;Esportes;Esportes-4;4;136,67;concluido;546,68
+70;2025-08-15;157;Recife;Casa;Casa-14;5;434,57;concluido;2172,85
+71;2025-08-19;67;Rio De Janeiro;Esportes;Esportes-9;5;364,99;concluido;1824,95
+72;2025-08-14;20;Belo Horizonte;Casa;Casa-8;3;342,11;concluido;1026,33
+73;2025-03-12;39;Rio De Janeiro;Eletronicos;Eletronicos-13;2;2163,29;concluido;4326,58
+74;2025-07-28;85;Recife;Esportes;Esportes-15;4;90,47;concluido;361,88
+75;2025-10-27;243;São Paulo;Esportes;Esportes-19;4;360,04;concluido;1440,16
+76;2025-07-19;219;Curitiba;Casa;Casa-18;5;731,89;concluido;3659,45
+77;2025-04-23;70;Curitiba;Esportes;Esportes-16;1;302,76;cancelado;302,76
+78;2025-03-26;216;Curitiba;Esportes;Esportes-5;5;397,18;concluido;1985,9
+79;2025-02-12;165;Curitiba;Eletronicos;Eletronicos-5;4;667,93;concluido;2671,72
+80;2025-06-17;55;Curitiba;Esportes;Esportes-11;3;544,8;concluido;1634,3999999999999
+81;2025-08-04;65;São Paulo;Casa;Casa-16;1;689,18;concluido;689,18
+82;2025-04-25;167;São Paulo;Casa;Casa-2;1;857,67;concluido;857,67
+83;2025-11-15;40;Rio De Janeiro;Eletronicos;Eletronicos-5;4;2057,96;cancelado;8231,84
+84;2025-08-27;180;Belo Horizonte;Moda;Moda-12;2;258,12;pendente;516,24
+85;2025-03-25;247;Belo Horizonte;Eletronicos;Eletronicos-4;5;223,18;concluido;1115,9
+86;2025-07-23;242;Rio De Janeiro;Esportes;Esportes-3;5;498,9;cancelado;2494,5
+87;2025-02-22;179;Belo Horizonte;Moda;Moda-20;1;326,64;cancelado;326,64
+88;2025-06-27;137;Curitiba;Eletronicos;Eletronicos-12;1;1591,99;concluido;1591,99
+89;2025-08-04;211;Curitiba;Eletronicos;Eletronicos-4;4;2888,24;cancelado;11552,96
+90;2025-12-29;40;Curitiba;Esportes;Esportes-6;5;677,56;concluido;3387,7999999999997
+91;2025-08-27;112;Recife;Esportes;Esportes-9;3;603,61;concluido;1810,83
+92;2025-08-19;63;Curitiba;Casa;Casa-19;5;621,28;concluido;3106,3999999999996
+93;2025-09-11;218;Belo Horizonte;Eletronicos;Eletronicos-6;4;754,54;concluido;3018,16
+94;2025-05-24;226;Recife;Casa;Casa-9;5;68,53;concluido;342,65
+95;2025-05-04;185;Curitiba;Eletronicos;Eletronicos-16;5;2310,77;pendente;11553,85
+96;2025-11-27;183;Curitiba;Esportes;Esportes-15;1;110,48;concluido;110,48
+97;2025-12-21;63;Belo Horizonte;Esportes;Esportes-19;3;357,62;concluido;1072,8600000000001
+98;2025-08-06;191;Recife;Casa;Casa-11;3;650,4;concluido;1951,1999999999998
+99;2025-05-09;60;São Paulo;Casa;Casa-7;3;160,43;concluido;481,29
+100;2025-04-09;56;Curitiba;Moda;Moda-9;5;391,58;concluido;1957,8999999999999
+101;2025-02-21;214;Rio De Janeiro;Casa;Casa-10;2;363,14;concluido;726,28
+102;2025-12-29;137;Rio De Janeiro;Eletronicos;Eletronicos-9;1;2926,74;concluido;2926,74
+103;2025-12-24;242;Rio De Janeiro;Casa;Casa-16;1;793,08;cancelado;793,08
+104;2025-08-29;123;Curitiba;Casa;Casa-11;2;871,02;concluido;1742,04
+105;2025-02-28;211;São Paulo;Esportes;Esportes-13;4;98,15;cancelado;392,6
+106;2025-03-19;39;Recife;Eletronicos;Eletronicos-10;1;2982,67;concluido;2982,67
+107;2025-11-07;153;Recife;Esportes;Esportes-8;5;297,25;concluido;1486,25
+108;2025-10-29;110;Belo Horizonte;Casa;Casa-19;5;110,59;pendente;552,95
+109;2025-04-17;161;Rio De Janeiro;Eletronicos;Eletronicos-9;1;597,61;concluido;597,61
+110;2025-03-22;1;Curitiba;Eletronicos;Eletronicos-15;5;1489,25;concluido;7446,25
+111;2025-05-28;181;Belo Horizonte;Moda;Moda-15;1;287,46;concluido;287,46
+112;2025-08-06;30;Recife;Moda;Moda-8;2;367,03;concluido;734,06
+113;2025-01-31;43;Belo Horizonte;Eletronicos;Eletronicos-20;5;2775,4;concluido;13877,0
+114;2025-08-28;177;Belo Horizonte;Eletronicos;Eletronicos-13;3;1576,35;concluido;4729,049999999999
+115;2025-02-11;154;São Paulo;Esportes;Esportes-14;3;442,41;concluido;1327,23
+116;2025-04-28;247;Recife;Eletronicos;Eletronicos-19;1;2998,78;cancelado;2998,78
+117;2025-10-23;11;Rio De Janeiro;Casa;Casa-16;5;607,27;concluido;3036,35
+118;2025-10-27;112;Curitiba;Moda;Moda-3;4;165,27;concluido;661,08
+119;2025-12-10;27;Rio De Janeiro;Casa;Casa-11;4;642,69;concluido;2570,76
+120;2025-10-09;10;Curitiba;Esportes;Esportes-3;3;214,06;concluido;642,1800000000001
+121;2025-09-21;212;São Paulo;Esportes;Esportes-18;4;318,61;concluido;1274,44
+122;2025-11-15;194;Curitiba;Casa;Casa-15;1;230,99;concluido;230,99
+123;2025-05-28;113;Curitiba;Moda;Moda-4;1;390,33;cancelado;390,33
+124;2025-12-30;41;Belo Horizonte;Moda;Moda-18;1;238,81;concluido;238,81
+125;2025-02-28;119;São Paulo;Moda;Moda-5;4;375,76;concluido;1503,04
+126;2025-08-01;214;Curitiba;Casa;Casa-16;2;443,7;concluido;887,4
+127;2025-04-08;236;Recife;Esportes;Esportes-17;2;611,62;concluido;1223,24
+128;2025-06-24;240;Recife;Esportes;Esportes-9;1;233,85;concluido;233,85
+129;2025-03-18;115;Recife;Esportes;Esportes-16;3;266,09;concluido;798,27
+130;2025-08-22;239;Belo Horizonte;Esportes;Esportes-7;2;421,67;concluido;843,34
+131;2025-01-23;82;Curitiba;Esportes;Esportes-13;4;692,47;cancelado;2769,88
+132;2025-09-11;247;São Paulo;Moda;Moda-5;5;387,53;concluido;1937,6499999999999
+133;2025-08-14;26;Recife;Eletronicos;Eletronicos-15;1;2208,96;concluido;2208,96
+134;2025-02-08;121;Belo Horizonte;Moda;Moda-11;5;289,37;cancelado;1446,85
+135;2025-06-18;219;Recife;Eletronicos;Eletronicos-13;3;1936,38;concluido;5809,14
+136;2025-11-13;18;Rio De Janeiro;Eletronicos;Eletronicos-10;2;2278,28;concluido;4556,56
+137;2025-11-21;181;São Paulo;Eletronicos;Eletronicos-15;2;2127,9;concluido;4255,8
+138;2025-06-16;204;São Paulo;Eletronicos;Eletronicos-10;3;1218,3;concluido;3654,8999999999996
+139;2025-09-29;106;Recife;Moda;Moda-6;2;103,02;cancelado;206,04
+140;2025-11-14;175;Rio De Janeiro;Esportes;Esportes-16;5;143,03;concluido;715,15
+141;2025-08-24;66;São Paulo;Casa;Casa-15;3;629,19;concluido;1887,5700000000002
+142;2025-08-15;242;Belo Horizonte;Eletronicos;Eletronicos-19;3;1970,98;concluido;5912,9400000000005
+143;2025-08-22;217;Belo Horizonte;Casa;Casa-7;4;776,8;concluido;3107,2
+144;2025-07-15;147;Belo Horizonte;Moda;Moda-19;3;397,37;concluido;1192,1100000000001
+145;2025-12-04;102;Belo Horizonte;Eletronicos;Eletronicos-1;5;2615,44;pendente;13077,2
+146;2025-11-07;191;Curitiba;Eletronicos;Eletronicos-10;2;1880,14;concluido;3760,28
+147;2025-11-22;49;Recife;Moda;Moda-9;2;266,17;cancelado;532,34
+148;2025-06-08;202;Curitiba;Eletronicos;Eletronicos-2;5;1189,85;concluido;5949,25
+149;2025-06-01;84;Curitiba;Eletronicos;Eletronicos-6;2;526,66;concluido;1053,32
+150;2025-09-29;129;Belo Horizonte;Casa;Casa-6;3;827,8;concluido;2483,3999999999996
+151;2025-06-23;206;São Paulo;Casa;Casa-15;1;178,24;concluido;178,24
+152;2025-10-13;94;São Paulo;Esportes;Esportes-13;1;221,9;concluido;221,9
+153;2025-07-08;173;Belo Horizonte;Esportes;Esportes-19;4;584,57;concluido;2338,28
+154;2025-12-12;60;Curitiba;Eletronicos;Eletronicos-1;5;2670,07;concluido;13350,35
+155;2025-11-09;57;São Paulo;Casa;Casa-15;3;605,36;concluido;1816,08
+156;2025-01-24;243;São Paulo;Moda;Moda-10;4;81,8;concluido;327,2
+157;2025-07-18;117;Belo Horizonte;Moda;Moda-18;4;251,44;pendente;1005,76
+158;2025-08-01;168;São Paulo;Moda;Moda-16;5;186,92;concluido;934,5999999999999
+159;2025-12-20;95;Rio De Janeiro;Eletronicos;Eletronicos-15;4;2859,08;concluido;11436,32
+160;2025-12-18;95;Recife;Eletronicos;Eletronicos-12;1;1284,7;concluido;1284,7
+161;2025-08-21;24;Rio De Janeiro;Eletronicos;Eletronicos-20;1;294,15;concluido;294,15
+162;2025-03-06;202;Recife;Moda;Moda-7;1;338,73;concluido;338,73
+163;2025-10-28;56;Rio De Janeiro;Moda;Moda-11;2;323,91;cancelado;647,82
+164;2025-05-22;220;Rio De Janeiro;Eletronicos;Eletronicos-5;5;864,36;concluido;4321,8
+165;2025-12-05;222;São Paulo;Eletronicos;Eletronicos-5;1;1170,99;concluido;1170,99
+166;2025-01-09;45;Belo Horizonte;Casa;Casa-2;2;683,04;concluido;1366,08
+167;2025-02-02;122;Curitiba;Eletronicos;Eletronicos-12;5;1841,95;concluido;9209,75
+168;2025-11-11;12;Recife;Moda;Moda-10;4;271,6;concluido;1086,4
+169;2025-09-03;217;Curitiba;Eletronicos;Eletronicos-14;1;1547,27;concluido;1547,27
+170;2025-02-11;83;Recife;Eletronicos;Eletronicos-5;1;509,65;cancelado;509,65
+171;2025-07-15;153;Recife;Casa;Casa-10;4;484,66;concluido;1938,64
+172;2025-12-26;30;Recife;Eletronicos;Eletronicos-7;4;1436,93;concluido;5747,72
+173;2025-06-23;212;Curitiba;Esportes;Esportes-13;4;524,25;concluido;2097,0
+174;2025-06-10;171;Belo Horizonte;Esportes;Esportes-12;2;496,43;concluido;992,86
+175;2025-02-16;213;São Paulo;Eletronicos;Eletronicos-3;4;425,21;pendente;1700,84
+176;2025-03-08;143;São Paulo;Casa;Casa-19;5;531,81;cancelado;2659,0499999999997
+177;2025-07-30;91;Curitiba;Eletronicos;Eletronicos-2;3;1861,17;concluido;5583,51
+178;2025-10-23;130;Rio De Janeiro;Eletronicos;Eletronicos-5;4;789,1;concluido;3156,4
+179;2025-10-12;95;São Paulo;Casa;Casa-9;5;249,97;concluido;1249,85
+180;2025-11-08;238;Belo Horizonte;Eletronicos;Eletronicos-1;2;928,82;concluido;1857,64
+181;2025-06-29;2;Rio De Janeiro;Casa;Casa-5;5;612,17;concluido;3060,85
+182;2025-11-21;249;São Paulo;Moda;Moda-3;5;117,45;concluido;587,25
+183;2025-06-24;41;Belo Horizonte;Esportes;Esportes-10;3;554,94;cancelado;1664,8200000000002
+184;2025-01-27;40;Rio De Janeiro;Eletronicos;Eletronicos-20;1;2070,81;concluido;2070,81
+185;2025-12-05;109;Curitiba;Esportes;Esportes-20;4;319,22;concluido;1276,88
+186;2025-06-26;111;São Paulo;Eletronicos;Eletronicos-10;5;1536,9;cancelado;7684,5
+187;2025-01-24;57;Curitiba;Casa;Casa-20;1;66,46;concluido;66,46
+188;2025-03-12;196;Belo Horizonte;Moda;Moda-10;3;83,19;concluido;249,57
+189;2025-03-31;34;Curitiba;Esportes;Esportes-18;2;375,17;cancelado;750,34
+190;2025-02-06;102;São Paulo;Casa;Casa-14;1;446,19;concluido;446,19
+191;2025-10-22;110;Recife;Casa;Casa-13;4;303,19;concluido;1212,76
+192;2025-06-16;44;Recife;Eletronicos;Eletronicos-15;3;401,17;concluido;1203,51
+193;2025-08-12;151;Curitiba;Moda;Moda-17;1;182,48;concluido;182,48
+194;2025-04-24;86;Rio De Janeiro;Casa;Casa-3;5;591,91;concluido;2959,5499999999997
+195;2025-06-28;90;Rio De Janeiro;Moda;Moda-8;1;92,72;concluido;92,72
+196;2025-11-05;40;São Paulo;Moda;Moda-6;4;207,02;cancelado;828,08
+197;2025-12-15;237;Recife;Esportes;Esportes-20;3;611,76;cancelado;1835,28
+198;2025-03-19;113;São Paulo;Casa;Casa-16;4;590,36;concluido;2361,44
+199;2025-06-30;130;São Paulo;Eletronicos;Eletronicos-10;4;1437,95;concluido;5751,8
+200;2025-05-27;20;São Paulo;Casa;Casa-20;5;485,94;concluido;2429,7
+201;2025-08-19;233;Recife;Eletronicos;Eletronicos-7;3;1874,27;concluido;5622,8099999999995
+202;2025-02-01;116;São Paulo;Moda;Moda-11;1;221,64;concluido;221,64
+203;2025-05-07;182;Curitiba;Eletronicos;Eletronicos-15;5;1639,83;concluido;8199,15
+204;2025-07-10;235;Belo Horizonte;Casa;Casa-13;4;710,55;cancelado;2842,2
+205;2025-11-20;166;Belo Horizonte;Eletronicos;Eletronicos-3;3;419,34;cancelado;1258,02
+206;2025-05-26;65;Recife;Esportes;Esportes-5;3;102,98;cancelado;308,94
+207;2025-06-29;80;Curitiba;Moda;Moda-5;5;295,18;concluido;1475,9
+208;2025-10-14;97;Belo Horizonte;Casa;Casa-5;5;138,5;cancelado;692,5
+209;2025-09-18;93;São Paulo;Esportes;Esportes-12;3;167,17;concluido;501,51
+210;2025-09-06;50;Rio De Janeiro;Casa;Casa-5;2;124,82;concluido;249,64
+211;2025-12-05;87;Recife;Eletronicos;Eletronicos-5;5;1223,65;concluido;6118,25
+212;2025-12-21;198;Recife;Moda;Moda-6;4;55,73;concluido;222,92
+213;2025-08-16;157;Belo Horizonte;Moda;Moda-15;2;232,24;concluido;464,48
+214;2025-04-10;95;Recife;Esportes;Esportes-15;4;550,14;concluido;2200,56
+215;2025-03-24;210;Rio De Janeiro;Esportes;Esportes-20;2;617,45;concluido;1234,9
+216;2025-07-10;142;São Paulo;Esportes;Esportes-17;1;235,29;concluido;235,29
+217;2025-08-19;232;Recife;Casa;Casa-5;4;137,04;concluido;548,16
+218;2025-06-28;239;São Paulo;Esportes;Esportes-14;1;307,7;concluido;307,7
+219;2025-07-17;21;Belo Horizonte;Moda;Moda-8;1;154,73;concluido;154,73
+220;2025-03-16;36;São Paulo;Casa;Casa-10;4;644,7;concluido;2578,8
+221;2025-08-18;158;São Paulo;Esportes;Esportes-3;1;216,35;concluido;216,35
+222;2025-02-26;199;Belo Horizonte;Esportes;Esportes-8;3;129,2;concluido;387,59999999999997
+223;2025-11-24;204;Recife;Esportes;Esportes-15;1;122,06;concluido;122,06
+224;2025-11-20;132;Recife;Eletronicos;Eletronicos-8;2;980,13;concluido;1960,26
+225;2025-05-04;147;Curitiba;Casa;Casa-6;1;499,73;concluido;499,73
+226;2025-09-27;140;Recife;Eletronicos;Eletronicos-17;5;207,95;concluido;1039,75
+227;2025-11-22;100;Belo Horizonte;Eletronicos;Eletronicos-9;1;1167,72;concluido;1167,72
+228;2025-05-04;188;São Paulo;Casa;Casa-19;3;172,06;concluido;516,1800000000001
+229;2025-11-26;45;Curitiba;Casa;Casa-16;2;741,66;concluido;1483,32
+230;2025-01-19;76;Rio De Janeiro;Esportes;Esportes-2;2;625,76;concluido;1251,52
+231;2025-09-21;102;Recife;Casa;Casa-16;3;90,76;cancelado;272,28000000000003
+232;2025-05-27;92;São Paulo;Moda;Moda-11;3;84,81;concluido;254,43
+233;2025-07-24;191;Curitiba;Esportes;Esportes-13;3;682,92;concluido;2048,7599999999998
+234;2025-07-08;237;Recife;Esportes;Esportes-9;1;522,6;concluido;522,6
+235;2025-11-05;211;Rio De Janeiro;Esportes;Esportes-18;3;258,79;concluido;776,3700000000001
+236;2025-12-05;76;Belo Horizonte;Casa;Casa-15;5;662,84;concluido;3314,2000000000003
+237;2025-06-29;115;São Paulo;Esportes;Esportes-12;5;698,8;concluido;3494,0
+238;2025-02-08;172;Curitiba;Eletronicos;Eletronicos-12;5;2433,12;cancelado;12165,599999999999
+239;2025-01-16;37;Recife;Moda;Moda-15;1;85,44;concluido;85,44
+240;2025-07-05;99;Recife;Casa;Casa-2;5;188,89;concluido;944,4499999999999
+241;2025-07-10;114;São Paulo;Casa;Casa-19;2;504,75;concluido;1009,5
+242;2025-11-29;72;Rio De Janeiro;Casa;Casa-4;1;677,97;concluido;677,97
+243;2025-10-15;31;Belo Horizonte;Esportes;Esportes-9;4;189,47;cancelado;757,88
+244;2025-12-22;235;Curitiba;Casa;Casa-7;1;174,01;concluido;174,01
+245;2025-03-30;231;Curitiba;Esportes;Esportes-3;3;484,1;pendente;1452,3000000000002
+246;2025-10-09;139;Belo Horizonte;Eletronicos;Eletronicos-10;2;2178,66;pendente;4357,32
+247;2025-07-05;131;Rio De Janeiro;Moda;Moda-4;2;325,14;concluido;650,28
+248;2025-01-14;93;Recife;Esportes;Esportes-19;3;353,81;concluido;1061,43
+249;2025-11-10;227;São Paulo;Moda;Moda-3;3;183,34;pendente;550,02
+250;2025-09-27;106;Curitiba;Esportes;Esportes-19;1;131,46;concluido;131,46
+251;2025-08-19;120;Recife;Eletronicos;Eletronicos-12;2;2652,19;concluido;5304,38
+252;2025-03-08;111;Recife;Moda;Moda-2;1;226,52;concluido;226,52
+253;2025-03-24;83;Rio De Janeiro;Moda;Moda-12;5;362,17;concluido;1810,8500000000001
+254;2025-04-11;163;Recife;Casa;Casa-9;2;585,02;cancelado;1170,04
+255;2025-09-15;165;Rio De Janeiro;Eletronicos;Eletronicos-19;5;589,45;cancelado;2947,25
+256;2025-10-16;11;São Paulo;Casa;Casa-3;1;856,78;cancelado;856,78
+257;2025-11-30;54;Recife;Casa;Casa-14;5;596,75;concluido;2983,75
+258;2025-11-25;245;Belo Horizonte;Casa;Casa-16;2;735,94;cancelado;1471,88
+259;2025-06-02;117;São Paulo;Esportes;Esportes-2;2;335,74;concluido;671,48
+260;2025-04-15;88;Recife;Esportes;Esportes-5;3;609,97;concluido;1829,91
+261;2025-07-24;34;Belo Horizonte;Casa;Casa-17;5;149,19;concluido;745,95
+262;2025-03-04;69;Curitiba;Esportes;Esportes-8;2;112,93;concluido;225,86
+263;2025-11-12;108;Rio De Janeiro;Esportes;Esportes-6;3;656,94;pendente;1970,8200000000002
+264;2025-04-08;196;Rio De Janeiro;Casa;Casa-16;5;452,12;concluido;2260,6
+265;2025-01-12;24;Curitiba;Esportes;Esportes-17;4;678,35;concluido;2713,4
+266;2025-01-25;13;Belo Horizonte;Casa;Casa-16;5;801,17;cancelado;4005,85
+267;2025-05-27;138;São Paulo;Esportes;Esportes-4;4;137,06;concluido;548,24
+268;2025-07-26;94;São Paulo;Casa;Casa-13;1;539,04;concluido;539,04
+269;2025-10-11;74;São Paulo;Casa;Casa-13;5;438,3;concluido;2191,5
+270;2025-11-16;175;Recife;Casa;Casa-4;2;879,07;concluido;1758,14
+271;2025-06-23;143;Belo Horizonte;Casa;Casa-5;2;566,07;concluido;1132,14
+272;2025-01-24;10;Rio De Janeiro;Eletronicos;Eletronicos-11;4;1630,1;concluido;6520,4
+273;2025-06-17;239;Recife;Moda;Moda-11;2;181,46;cancelado;362,92
+274;2025-10-31;87;Recife;Casa;Casa-17;5;471,47;cancelado;2357,3500000000004
+275;2025-09-01;209;São Paulo;Casa;Casa-12;3;626,0;concluido;1878,0
+276;2025-12-19;162;São Paulo;Casa;Casa-20;4;283,05;cancelado;1132,2
+277;2025-01-27;150;Curitiba;Moda;Moda-6;5;266,45;cancelado;1332,25
+278;2025-03-17;211;Rio De Janeiro;Esportes;Esportes-2;5;666,33;concluido;3331,65
+279;2025-01-10;113;Belo Horizonte;Moda;Moda-14;2;188,67;concluido;377,34
+280;2025-09-14;199;Recife;Esportes;Esportes-16;1;508,75;concluido;508,75
+281;2025-10-15;84;Curitiba;Moda;Moda-17;4;152,95;concluido;611,8
+282;2025-09-30;88;Recife;Esportes;Esportes-12;3;446,55;concluido;1339,65
+283;2025-05-23;143;Belo Horizonte;Moda;Moda-8;3;317,62;pendente;952,86
+284;2025-12-20;181;Curitiba;Moda;Moda-11;4;165,57;pendente;662,28
+285;2025-05-28;32;Recife;Casa;Casa-18;4;812,44;concluido;3249,76
+286;2025-03-16;75;São Paulo;Casa;Casa-10;1;350,95;concluido;350,95
+287;2025-09-03;55;Rio De Janeiro;Casa;Casa-18;3;843,74;pendente;2531,2200000000003
+288;2025-03-12;28;Recife;Casa;Casa-19;2;263,66;cancelado;527,32
+289;2025-11-23;60;São Paulo;Moda;Moda-4;4;158,91;concluido;635,64
+290;2025-12-15;198;Rio De Janeiro;Eletronicos;Eletronicos-1;5;2937,05;concluido;14685,25
+291;2025-12-01;240;Curitiba;Esportes;Esportes-16;2;541,34;concluido;1082,68
+292;2025-05-27;166;São Paulo;Casa;Casa-3;5;255,06;pendente;1275,3
+293;2025-03-31;107;Rio De Janeiro;Eletronicos;Eletronicos-2;4;2395,69;concluido;9582,76
+294;2025-01-20;3;Belo Horizonte;Casa;Casa-19;5;150,13;concluido;750,65
+295;2025-08-21;165;Recife;Casa;Casa-17;4;806,98;concluido;3227,92
+296;2025-05-20;50;São Paulo;Esportes;Esportes-11;2;525,23;cancelado;1050,46
+297;2025-04-06;4;Belo Horizonte;Casa;Casa-10;5;626,5;concluido;3132,5
+298;2025-11-09;220;Curitiba;Moda;Moda-14;5;158,05;concluido;790,25
+299;2025-04-05;36;Curitiba;Eletronicos;Eletronicos-11;2;169,47;concluido;338,94
+300;2025-08-17;193;Belo Horizonte;Moda;Moda-11;3;249,69;cancelado;749,0699999999999
+301;2025-05-14;168;Belo Horizonte;Eletronicos;Eletronicos-8;1;2053,19;concluido;2053,19
+302;2025-03-23;104;Recife;Casa;Casa-10;1;596,52;concluido;596,52
+303;2025-11-11;57;Rio De Janeiro;Casa;Casa-5;4;188,68;pendente;754,72
+304;2025-08-01;180;Recife;Casa;Casa-16;5;733,68;concluido;3668,3999999999996
+305;2025-12-15;194;Recife;Moda;Moda-3;5;200,83;pendente;1004,1500000000001
+306;2025-02-09;235;Recife;Casa;Casa-4;1;756,17;concluido;756,17
+307;2025-10-21;138;Rio De Janeiro;Moda;Moda-6;3;347,61;concluido;1042,83
+308;2025-12-15;53;Recife;Eletronicos;Eletronicos-16;1;2711,83;concluido;2711,83
+309;2025-08-21;34;Recife;Eletronicos;Eletronicos-14;4;1757,15;concluido;7028,6
+310;2025-12-11;207;Belo Horizonte;Esportes;Esportes-1;4;215,4;concluido;861,6
+311;2025-10-24;19;São Paulo;Moda;Moda-14;3;292,14;concluido;876,42
+312;2025-02-05;240;Curitiba;Eletronicos;Eletronicos-2;3;1315,27;concluido;3945,81
+313;2025-07-11;229;Curitiba;Esportes;Esportes-15;4;294,17;cancelado;1176,68
+314;2025-12-01;221;Belo Horizonte;Moda;Moda-4;2;397,42;concluido;794,84
+315;2025-04-25;214;São Paulo;Moda;Moda-1;3;206,68;pendente;620,04
+316;2025-09-30;98;Rio De Janeiro;Esportes;Esportes-8;4;275,0;concluido;1100,0
+317;2025-02-27;9;Curitiba;Moda;Moda-20;1;126,64;concluido;126,64
+318;2025-11-01;9;Curitiba;Eletronicos;Eletronicos-20;1;847,49;concluido;847,49
+319;2025-08-13;60;Recife;Esportes;Esportes-7;1;141,09;concluido;141,09
+320;2025-10-22;82;Recife;Moda;Moda-20;3;125,29;concluido;375,87
+321;2025-07-31;77;Belo Horizonte;Moda;Moda-2;5;381,47;pendente;1907,3500000000001
+322;2025-11-17;174;Curitiba;Moda;Moda-18;4;56,88;concluido;227,52
+323;2025-09-26;82;Curitiba;Esportes;Esportes-14;2;244,93;concluido;489,86
+324;2025-05-04;218;Rio De Janeiro;Esportes;Esportes-10;2;573,75;concluido;1147,5
+325;2025-08-02;143;Recife;Esportes;Esportes-5;4;207,86;concluido;831,44
+326;2025-11-28;21;Curitiba;Casa;Casa-12;1;509,93;concluido;509,93
+327;2025-05-18;97;Recife;Eletronicos;Eletronicos-20;1;2639,82;concluido;2639,82
+328;2025-09-03;54;Belo Horizonte;Moda;Moda-10;1;116,25;concluido;116,25
+329;2025-09-03;235;Rio De Janeiro;Eletronicos;Eletronicos-20;2;1280,4;concluido;2560,8
+330;2025-05-25;98;Curitiba;Casa;Casa-18;3;319,07;concluido;957,21
+331;2025-08-27;26;Curitiba;Esportes;Esportes-11;2;290,96;concluido;581,92
+332;2025-10-16;222;Rio De Janeiro;Eletronicos;Eletronicos-5;1;893,21;cancelado;893,21
+333;2025-06-01;40;Rio De Janeiro;Esportes;Esportes-11;2;296,9;concluido;593,8
+334;2025-10-09;168;Belo Horizonte;Esportes;Esportes-9;4;678,23;cancelado;2712,92
+335;2025-08-24;44;Belo Horizonte;Esportes;Esportes-6;2;518,2;concluido;1036,4
+336;2025-10-05;165;São Paulo;Moda;Moda-17;1;342,06;concluido;342,06
+337;2025-01-04;106;Rio De Janeiro;Eletronicos;Eletronicos-8;1;2165,43;concluido;2165,43
+338;2025-09-16;117;Belo Horizonte;Moda;Moda-2;5;269,58;cancelado;1347,8999999999999
+339;2025-12-04;125;São Paulo;Esportes;Esportes-1;5;408,57;concluido;2042,85
+340;2025-09-29;185;Belo Horizonte;Eletronicos;Eletronicos-18;3;198,86;pendente;596,58
+341;2025-04-02;28;São Paulo;Esportes;Esportes-17;2;206,63;cancelado;413,26
+342;2025-07-01;69;Curitiba;Casa;Casa-3;3;865,81;concluido;2597,43
+343;2025-12-23;58;Belo Horizonte;Moda;Moda-3;1;73,66;concluido;73,66
+344;2025-10-10;122;São Paulo;Esportes;Esportes-1;2;103,75;concluido;207,5
+345;2025-10-17;220;São Paulo;Casa;Casa-17;1;253,0;pendente;253,0
+346;2025-05-19;12;São Paulo;Esportes;Esportes-9;5;416,28;concluido;2081,3999999999996
+347;2025-06-11;5;Rio De Janeiro;Moda;Moda-19;2;310,81;pendente;621,62
+348;2025-02-09;77;Rio De Janeiro;Esportes;Esportes-19;2;418,35;concluido;836,7
+349;2025-07-16;194;Rio De Janeiro;Casa;Casa-3;5;686,18;concluido;3430,8999999999996
+350;2025-02-20;112;Rio De Janeiro;Eletronicos;Eletronicos-3;3;1874,73;cancelado;5624,1900000000005
+351;2025-06-17;8;Belo Horizonte;Esportes;Esportes-15;4;198,29;concluido;793,16
+352;2025-08-10;48;Recife;Esportes;Esportes-13;1;551,91;concluido;551,91
+353;2025-02-07;22;Belo Horizonte;Moda;Moda-5;4;296,2;cancelado;1184,8
+354;2025-07-19;82;Belo Horizonte;Moda;Moda-4;1;41,87;concluido;41,87
+355;2025-07-04;195;Belo Horizonte;Esportes;Esportes-4;2;106,74;concluido;213,48
+356;2025-10-13;143;Recife;Esportes;Esportes-14;1;67,07;concluido;67,07
+357;2025-11-02;154;Belo Horizonte;Eletronicos;Eletronicos-13;1;981,76;concluido;981,76
+358;2025-10-14;232;Rio De Janeiro;Eletronicos;Eletronicos-19;5;633,31;concluido;3166,5499999999997
+359;2025-03-13;69;Belo Horizonte;Moda;Moda-9;4;92,54;concluido;370,16
+360;2025-05-22;108;Belo Horizonte;Esportes;Esportes-16;1;284,73;concluido;284,73
+361;2025-11-01;158;Rio De Janeiro;Esportes;Esportes-15;1;138,07;concluido;138,07
+362;2025-06-20;216;Recife;Esportes;Esportes-13;3;336,14;concluido;1008,42
+363;2025-06-03;83;Recife;Moda;Moda-7;4;153,11;concluido;612,44
+364;2025-05-30;189;Curitiba;Casa;Casa-19;2;333,74;concluido;667,48
+365;2025-07-06;30;Recife;Esportes;Esportes-7;5;698,22;concluido;3491,1000000000004
+366;2025-08-25;242;Rio De Janeiro;Eletronicos;Eletronicos-15;3;2519,15;concluido;7557,450000000001
+367;2025-12-11;128;Rio De Janeiro;Esportes;Esportes-10;2;214,24;concluido;428,48
+368;2025-07-13;19;Curitiba;Esportes;Esportes-20;4;428,46;concluido;1713,84
+369;2025-10-06;10;Belo Horizonte;Esportes;Esportes-18;5;464,82;concluido;2324,1
+370;2025-05-08;169;Belo Horizonte;Eletronicos;Eletronicos-6;5;276,25;cancelado;1381,25
+371;2025-06-19;248;Curitiba;Esportes;Esportes-4;1;114,09;concluido;114,09
+372;2025-08-17;96;Curitiba;Moda;Moda-15;5;288,56;concluido;1442,8
+373;2025-01-13;124;São Paulo;Casa;Casa-10;4;833,26;concluido;3333,04
+374;2025-03-14;90;Belo Horizonte;Eletronicos;Eletronicos-11;4;2385,17;concluido;9540,68
+375;2025-06-28;122;São Paulo;Esportes;Esportes-15;4;257,29;concluido;1029,16
+376;2025-12-30;30;São Paulo;Eletronicos;Eletronicos-11;1;2079,85;concluido;2079,85
+377;2025-09-22;45;Recife;Moda;Moda-6;3;241,55;concluido;724,6500000000001
+378;2025-07-27;162;Rio De Janeiro;Moda;Moda-6;4;182,41;pendente;729,64
+379;2025-08-19;152;Curitiba;Moda;Moda-13;1;293,7;concluido;293,7
+380;2025-12-27;208;São Paulo;Casa;Casa-19;1;731,58;concluido;731,58
+381;2025-07-07;84;Rio De Janeiro;Moda;Moda-15;1;134,45;concluido;134,45
+382;2025-11-02;100;Recife;Casa;Casa-13;5;155,95;concluido;779,75
+383;2025-11-13;45;Belo Horizonte;Esportes;Esportes-20;5;105,09;concluido;525,45
+384;2025-03-02;62;Belo Horizonte;Casa;Casa-4;2;373,58;concluido;747,16
+385;2025-08-03;153;Rio De Janeiro;Esportes;Esportes-19;4;324,98;concluido;1299,92
+386;2025-10-12;43;Curitiba;Moda;Moda-10;2;107,36;concluido;214,72
+387;2025-07-03;244;São Paulo;Eletronicos;Eletronicos-16;2;706,12;concluido;1412,24
+388;2025-07-29;176;Curitiba;Esportes;Esportes-14;4;367,65;concluido;1470,6
+389;2025-04-23;75;São Paulo;Eletronicos;Eletronicos-9;2;1682,18;concluido;3364,36
+390;2025-10-17;191;Curitiba;Esportes;Esportes-18;5;123,59;concluido;617,95
+391;2025-10-06;211;Belo Horizonte;Casa;Casa-18;1;698,4;concluido;698,4
+392;2025-08-06;27;Rio De Janeiro;Moda;Moda-10;1;201,9;concluido;201,9
+393;2025-08-13;222;São Paulo;Eletronicos;Eletronicos-8;2;2460,5;cancelado;4921,0
+394;2025-12-30;157;Curitiba;Casa;Casa-6;5;176,96;concluido;884,8000000000001
+395;2025-01-31;146;Belo Horizonte;Moda;Moda-18;3;254,87;concluido;764,61
+396;2025-12-27;75;Belo Horizonte;Casa;Casa-19;3;860,01;concluido;2580,0299999999997
+397;2025-03-11;247;Curitiba;Eletronicos;Eletronicos-2;3;2621,09;concluido;7863,27
+398;2025-05-08;38;Belo Horizonte;Moda;Moda-8;4;216,21;cancelado;864,84
+399;2025-11-18;107;Curitiba;Casa;Casa-15;1;592,25;concluido;592,25
+400;2025-09-21;192;Belo Horizonte;Esportes;Esportes-12;4;667,67;concluido;2670,68
+401;2025-02-17;188;Curitiba;Eletronicos;Eletronicos-12;1;2417,68;concluido;2417,68
+402;2025-08-08;212;Rio De Janeiro;Moda;Moda-16;3;156,23;concluido;468,68999999999994
+403;2025-10-08;148;Rio De Janeiro;Casa;Casa-19;4;722,18;cancelado;2888,72
+404;2025-01-24;26;Curitiba;Eletronicos;Eletronicos-1;1;2798,88;concluido;2798,88
+405;2025-08-22;1;Curitiba;Esportes;Esportes-7;2;623,4;concluido;1246,8
+406;2025-05-21;24;Belo Horizonte;Moda;Moda-9;1;173,86;cancelado;173,86
+407;2025-01-27;102;Belo Horizonte;Moda;Moda-8;4;275,97;pendente;1103,88
+408;2025-01-01;55;Curitiba;Eletronicos;Eletronicos-3;2;1841,99;concluido;3683,98
+409;2025-01-05;3;Belo Horizonte;Esportes;Esportes-4;4;501,12;concluido;2004,48
+410;2025-04-28;99;São Paulo;Eletronicos;Eletronicos-4;1;1043,05;concluido;1043,05
+411;2025-07-15;199;Rio De Janeiro;Moda;Moda-5;1;230,98;concluido;230,98
+412;2025-08-14;90;Rio De Janeiro;Moda;Moda-5;4;261,79;concluido;1047,16
+413;2025-02-14;230;São Paulo;Moda;Moda-5;1;252,25;concluido;252,25
+414;2025-08-08;81;Rio De Janeiro;Casa;Casa-8;3;601,48;concluido;1804,44
+415;2025-12-20;7;Belo Horizonte;Casa;Casa-7;5;569,82;concluido;2849,1000000000004
+416;2025-06-01;166;São Paulo;Esportes;Esportes-8;4;300,83;concluido;1203,32
+417;2025-11-23;153;São Paulo;Esportes;Esportes-17;1;691,47;concluido;691,47
+418;2025-07-18;221;Recife;Moda;Moda-14;3;236,69;concluido;710,0699999999999
+419;2025-02-07;5;Recife;Esportes;Esportes-3;1;220,42;concluido;220,42
+420;2025-07-23;130;Belo Horizonte;Eletronicos;Eletronicos-17;4;1357,19;concluido;5428,76
+421;2025-11-24;138;Recife;Eletronicos;Eletronicos-20;2;940,78;concluido;1881,56
+422;2025-09-19;236;Rio De Janeiro;Eletronicos;Eletronicos-5;5;1081,24;cancelado;5406,2
+423;2025-06-08;179;Curitiba;Eletronicos;Eletronicos-8;1;846,77;concluido;846,77
+424;2025-08-21;157;Recife;Eletronicos;Eletronicos-2;3;2048,33;cancelado;6144,99
+425;2025-03-03;4;Rio De Janeiro;Moda;Moda-1;2;218,71;concluido;437,42
+426;2025-03-27;96;Rio De Janeiro;Casa;Casa-9;1;708,0;concluido;708,0
+427;2025-08-08;70;Recife;Casa;Casa-3;3;658,35;cancelado;1975,0500000000002
+428;2025-09-12;117;Recife;Eletronicos;Eletronicos-12;1;1573,89;cancelado;1573,89
+429;2025-07-08;41;Belo Horizonte;Moda;Moda-4;5;282,68;concluido;1413,4
+430;2025-09-18;1;São Paulo;Moda;Moda-1;2;56,55;concluido;113,1
+431;2025-03-18;46;São Paulo;Esportes;Esportes-18;4;195,93;concluido;783,72
+432;2025-06-13;70;São Paulo;Esportes;Esportes-19;3;127,61;cancelado;382,83
+433;2025-04-02;58;Recife;Eletronicos;Eletronicos-2;4;346,44;concluido;1385,76
+434;2025-06-09;84;São Paulo;Casa;Casa-18;4;66,69;concluido;266,76
+435;2025-10-16;201;Belo Horizonte;Casa;Casa-20;2;449,7;cancelado;899,4
+436;2025-04-11;188;Recife;Esportes;Esportes-8;2;54,15;concluido;108,3
+437;2025-04-30;139;Belo Horizonte;Eletronicos;Eletronicos-1;3;154,17;cancelado;462,51
+438;2025-06-07;27;Rio De Janeiro;Esportes;Esportes-17;2;322,88;concluido;645,76
+439;2025-12-31;72;São Paulo;Moda;Moda-2;2;363,02;concluido;726,04
+440;2025-12-25;230;Belo Horizonte;Esportes;Esportes-15;1;427,5;concluido;427,5
+441;2025-11-23;210;Curitiba;Moda;Moda-3;5;244,42;concluido;1222,1
+442;2025-05-02;75;Belo Horizonte;Moda;Moda-11;4;292,26;pendente;1169,04
+443;2025-06-12;116;Belo Horizonte;Casa;Casa-8;1;852,59;concluido;852,59
+444;2025-03-21;28;Rio De Janeiro;Eletronicos;Eletronicos-15;4;1044,99;concluido;4179,96
+445;2025-04-17;116;Belo Horizonte;Casa;Casa-15;3;776,09;concluido;2328,27
+446;2025-12-18;78;Recife;Moda;Moda-2;2;340,93;concluido;681,86
+447;2025-02-16;183;Rio De Janeiro;Moda;Moda-12;4;224,85;cancelado;899,4
+448;2025-05-14;210;Rio De Janeiro;Casa;Casa-1;4;777,87;concluido;3111,48
+449;2025-02-18;119;São Paulo;Moda;Moda-5;1;44,3;concluido;44,3
+450;2025-04-12;211;Curitiba;Moda;Moda-12;1;249,64;concluido;249,64
+451;2025-01-12;17;Rio De Janeiro;Eletronicos;Eletronicos-15;2;412,14;concluido;824,28
+452;2025-01-22;242;Curitiba;Eletronicos;Eletronicos-2;2;2783,78;concluido;5567,56
+453;2025-09-12;8;Curitiba;Esportes;Esportes-14;2;280,06;concluido;560,12
+454;2025-05-24;115;Rio De Janeiro;Casa;Casa-2;5;580,11;concluido;2900,55
+455;2025-09-13;106;Recife;Casa;Casa-16;1;133,69;concluido;133,69
+456;2025-08-03;52;Recife;Moda;Moda-8;5;326,14;concluido;1630,6999999999998
+457;2025-09-03;140;Curitiba;Casa;Casa-12;5;482,01;concluido;2410,05
+458;2025-04-03;7;Belo Horizonte;Casa;Casa-20;2;84,61;concluido;169,22
+459;2025-08-30;136;Belo Horizonte;Eletronicos;Eletronicos-19;2;2925,84;concluido;5851,68
+460;2025-12-03;62;Belo Horizonte;Moda;Moda-18;1;315,06;concluido;315,06
+461;2025-07-01;240;Rio De Janeiro;Esportes;Esportes-6;2;435,14;pendente;870,28
+462;2025-10-30;8;Belo Horizonte;Casa;Casa-19;5;179,37;concluido;896,85
+463;2025-10-05;80;Rio De Janeiro;Esportes;Esportes-16;1;108,67;concluido;108,67
+464;2025-01-11;135;Curitiba;Moda;Moda-1;3;370,44;concluido;1111,32
+465;2025-06-24;184;Rio De Janeiro;Moda;Moda-11;1;47,89;cancelado;47,89
+466;2025-02-26;217;Recife;Moda;Moda-12;1;174,49;cancelado;174,49
+467;2025-10-28;26;Belo Horizonte;Esportes;Esportes-10;3;138,69;concluido;416,07
+468;2025-11-24;246;Curitiba;Esportes;Esportes-11;2;509,67;concluido;1019,34
+469;2025-04-25;171;Recife;Casa;Casa-6;4;317,73;pendente;1270,92
+470;2025-03-07;46;São Paulo;Casa;Casa-19;4;774,64;cancelado;3098,56
+471;2025-04-04;155;Belo Horizonte;Eletronicos;Eletronicos-20;2;1972,99;concluido;3945,98
+472;2025-03-14;85;São Paulo;Esportes;Esportes-8;3;688,55;concluido;2065,6499999999996
+473;2025-12-29;172;Belo Horizonte;Eletronicos;Eletronicos-15;1;905,86;concluido;905,86
+474;2025-06-29;66;São Paulo;Eletronicos;Eletronicos-1;1;1249,92;pendente;1249,92
+475;2025-03-27;227;Curitiba;Esportes;Esportes-16;4;278,3;concluido;1113,2
+476;2025-09-03;202;Recife;Eletronicos;Eletronicos-8;2;1436,17;concluido;2872,34
+477;2025-01-11;82;Belo Horizonte;Casa;Casa-4;1;347,12;concluido;347,12
+478;2025-02-08;141;São Paulo;Moda;Moda-11;5;394,7;concluido;1973,5
+479;2025-08-09;242;Rio De Janeiro;Eletronicos;Eletronicos-20;4;597,75;concluido;2391,0
+480;2025-04-16;250;Rio De Janeiro;Casa;Casa-14;5;666,51;pendente;3332,55
+481;2025-12-05;73;Belo Horizonte;Casa;Casa-8;1;101,69;cancelado;101,69
+482;2025-03-20;14;Belo Horizonte;Esportes;Esportes-1;4;106,96;cancelado;427,84
+483;2025-04-13;25;São Paulo;Esportes;Esportes-7;2;464,82;concluido;929,64
+484;2025-03-01;79;Curitiba;Esportes;Esportes-16;4;631,67;concluido;2526,68
+485;2025-11-25;140;Curitiba;Eletronicos;Eletronicos-6;3;2673,65;concluido;8020,950000000001
+486;2025-08-17;12;Belo Horizonte;Moda;Moda-15;4;134,82;concluido;539,28
+487;2025-03-19;193;São Paulo;Eletronicos;Eletronicos-3;3;2453,31;concluido;7359,93
+488;2025-10-11;16;Curitiba;Moda;Moda-17;4;387,63;cancelado;1550,52
+489;2025-10-21;226;Rio De Janeiro;Esportes;Esportes-16;3;101,32;pendente;303,96
+490;2025-09-15;147;Recife;Eletronicos;Eletronicos-19;5;570,23;concluido;2851,15
+491;2025-03-27;249;Rio De Janeiro;Moda;Moda-7;2;55,36;concluido;110,72
+492;2025-04-14;211;Rio De Janeiro;Esportes;Esportes-20;3;257,84;pendente;773,52
+493;2025-02-14;100;Recife;Eletronicos;Eletronicos-13;5;1079,46;concluido;5397,3
+494;2025-01-07;202;Recife;Esportes;Esportes-19;5;558,1;concluido;2790,5
+495;2025-03-18;38;Recife;Esportes;Esportes-19;5;542,95;concluido;2714,75
+496;2025-10-16;200;São Paulo;Eletronicos;Eletronicos-10;5;2658,39;concluido;13291,949999999999
+497;2025-07-16;168;Curitiba;Casa;Casa-19;5;457,36;concluido;2286,8
+498;2025-07-26;37;Recife;Casa;Casa-20;4;92,58;concluido;370,32
+499;2025-01-26;191;Curitiba;Moda;Moda-9;3;47,28;concluido;141,84
+500;2025-05-24;216;Curitiba;Casa;Casa-4;2;172,88;pendente;345,76
+501;2025-06-14;69;Curitiba;Esportes;Esportes-20;1;172,16;concluido;172,16
+502;2025-09-06;195;Recife;Esportes;Esportes-12;1;384,93;concluido;384,93
+503;2025-06-09;182;Recife;Eletronicos;Eletronicos-13;2;2374,47;concluido;4748,94
+504;2025-03-30;50;Rio De Janeiro;Eletronicos;Eletronicos-2;2;244,25;concluido;488,5
+505;2025-12-27;51;Belo Horizonte;Casa;Casa-12;4;484,31;cancelado;1937,24
+506;2025-12-15;8;Rio De Janeiro;Eletronicos;Eletronicos-12;4;1843,02;concluido;7372,08
+507;2025-10-28;142;Belo Horizonte;Esportes;Esportes-12;2;594,47;concluido;1188,94
+508;2025-05-26;8;Curitiba;Eletronicos;Eletronicos-2;2;2583,39;concluido;5166,78
+509;2025-11-28;58;Rio De Janeiro;Moda;Moda-9;4;224,78;cancelado;899,12
+510;2025-08-31;234;Rio De Janeiro;Eletronicos;Eletronicos-6;5;2432,46;concluido;12162,3
+511;2025-11-08;207;Belo Horizonte;Casa;Casa-9;4;812,21;concluido;3248,84
+512;2025-05-10;56;Curitiba;Esportes;Esportes-10;5;585,8;concluido;2929,0
+513;2025-01-04;131;Belo Horizonte;Eletronicos;Eletronicos-18;5;1885,79;concluido;9428,95
+514;2025-09-04;17;Belo Horizonte;Eletronicos;Eletronicos-9;3;2605,25;concluido;7815,75
+515;2025-04-07;39;Recife;Casa;Casa-8;1;736,56;cancelado;736,56
+516;2025-12-05;82;Rio De Janeiro;Esportes;Esportes-1;4;698,35;concluido;2793,4
+517;2025-07-27;100;São Paulo;Esportes;Esportes-19;5;580,41;concluido;2902,0499999999997
+518;2025-12-18;137;Curitiba;Moda;Moda-12;5;148,07;concluido;740,3499999999999
+519;2025-05-31;25;Curitiba;Moda;Moda-5;3;301,07;concluido;903,21
+520;2025-12-15;231;Belo Horizonte;Moda;Moda-3;2;167,9;pendente;335,8
+521;2025-08-04;202;Belo Horizonte;Casa;Casa-12;3;551,88;concluido;1655,6399999999999
+522;2025-08-29;14;Recife;Eletronicos;Eletronicos-19;5;352,96;concluido;1764,8
+523;2025-12-15;98;Recife;Eletronicos;Eletronicos-10;4;304,08;concluido;1216,32
+524;2025-04-13;88;Curitiba;Moda;Moda-19;4;91,56;pendente;366,24
+525;2025-02-11;125;Belo Horizonte;Moda;Moda-6;3;268,42;concluido;805,26
+526;2025-05-21;54;Rio De Janeiro;Esportes;Esportes-19;2;368,23;concluido;736,46
+527;2025-11-11;112;Curitiba;Moda;Moda-13;4;387,52;concluido;1550,08
+528;2025-01-20;137;Rio De Janeiro;Eletronicos;Eletronicos-12;1;2692,22;concluido;2692,22
+529;2025-01-10;174;São Paulo;Moda;Moda-8;2;289,67;concluido;579,34
+530;2025-03-08;27;Curitiba;Casa;Casa-17;5;317,14;concluido;1585,6999999999998
+531;2025-06-02;243;Belo Horizonte;Eletronicos;Eletronicos-15;5;1849,65;concluido;9248,25
+532;2025-12-18;35;Belo Horizonte;Esportes;Esportes-16;3;537,58;concluido;1612,7400000000002
+533;2025-01-10;59;Rio De Janeiro;Esportes;Esportes-5;2;527,15;cancelado;1054,3
+534;2025-03-05;94;São Paulo;Moda;Moda-13;3;317,65;cancelado;952,9499999999999
+535;2025-11-01;13;São Paulo;Eletronicos;Eletronicos-1;1;2115,79;concluido;2115,79
+536;2025-07-14;32;Recife;Esportes;Esportes-9;4;506,21;concluido;2024,84
+537;2025-06-04;108;São Paulo;Eletronicos;Eletronicos-17;3;1924,97;pendente;5774,91
+538;2025-08-03;213;São Paulo;Moda;Moda-17;5;82,38;concluido;411,9
+539;2025-09-12;51;Recife;Eletronicos;Eletronicos-7;3;2519,77;concluido;7559,3099999999995
+540;2025-12-27;105;Belo Horizonte;Casa;Casa-6;1;520,44;concluido;520,44
+541;2025-06-19;61;São Paulo;Esportes;Esportes-1;1;639,47;cancelado;639,47
+542;2025-03-18;244;São Paulo;Esportes;Esportes-17;1;520,32;concluido;520,32
+543;2025-11-26;60;Curitiba;Casa;Casa-10;3;449,99;concluido;1349,97
+544;2025-01-21;219;Belo Horizonte;Moda;Moda-12;3;193,36;concluido;580,08
+545;2025-01-24;3;Rio De Janeiro;Eletronicos;Eletronicos-6;3;1168,95;concluido;3506,8500000000004
+546;2025-02-17;96;Belo Horizonte;Casa;Casa-6;1;396,65;concluido;396,65
+547;2025-07-17;177;Curitiba;Casa;Casa-14;2;154,97;pendente;309,94
+548;2025-03-23;27;Curitiba;Eletronicos;Eletronicos-19;4;2436,45;cancelado;9745,8
+549;2025-04-03;157;Curitiba;Esportes;Esportes-12;5;68,73;cancelado;343,65000000000003
+550;2025-09-05;236;Curitiba;Moda;Moda-4;4;198,65;concluido;794,6
+551;2025-12-02;81;São Paulo;Casa;Casa-17;5;667,97;concluido;3339,8500000000004
+552;2025-09-23;134;Recife;Casa;Casa-4;4;615,84;concluido;2463,36
+553;2025-06-27;170;Curitiba;Esportes;Esportes-5;5;629,84;cancelado;3149,2000000000003
+554;2025-01-06;165;Rio De Janeiro;Eletronicos;Eletronicos-17;4;2577,83;concluido;10311,32
+555;2025-09-09;83;Rio De Janeiro;Eletronicos;Eletronicos-11;3;293,5;concluido;880,5
+556;2025-07-26;210;Rio De Janeiro;Esportes;Esportes-3;4;338,72;cancelado;1354,88
+557;2025-02-15;220;Curitiba;Esportes;Esportes-15;3;127,16;concluido;381,48
+558;2025-02-22;104;Curitiba;Eletronicos;Eletronicos-2;5;1714,93;concluido;8574,65
+559;2025-09-18;144;Rio De Janeiro;Casa;Casa-15;3;365,21;concluido;1095,6299999999999
+560;2025-08-21;85;Recife;Moda;Moda-20;5;210,33;cancelado;1051,65
+561;2025-08-20;30;São Paulo;Casa;Casa-8;1;346,74;cancelado;346,74
+562;2025-10-08;134;Belo Horizonte;Casa;Casa-4;1;813,38;concluido;813,38
+563;2025-07-29;28;Belo Horizonte;Moda;Moda-20;2;107,52;concluido;215,04
+564;2025-08-23;212;Rio De Janeiro;Moda;Moda-11;1;312,57;concluido;312,57
+565;2025-08-19;118;Recife;Eletronicos;Eletronicos-17;2;2896,99;concluido;5793,98
+566;2025-10-11;240;Curitiba;Eletronicos;Eletronicos-19;4;2784,46;concluido;11137,84
+567;2025-03-07;27;Curitiba;Moda;Moda-20;5;357,77;concluido;1788,85
+568;2025-08-03;156;Rio De Janeiro;Esportes;Esportes-9;4;676,34;concluido;2705,36
+569;2025-03-10;36;Curitiba;Esportes;Esportes-20;5;244,29;pendente;1221,45
+570;2025-12-31;189;Recife;Casa;Casa-7;2;236,16;pendente;472,32
+571;2025-12-18;89;Rio De Janeiro;Casa;Casa-6;5;515,69;cancelado;2578,4500000000003
+572;2025-12-30;30;Belo Horizonte;Casa;Casa-18;4;549,56;cancelado;2198,24
+573;2025-12-12;192;Recife;Esportes;Esportes-10;4;575,4;concluido;2301,6
+574;2025-01-13;98;Rio De Janeiro;Eletronicos;Eletronicos-2;1;719,72;concluido;719,72
+575;2025-12-16;65;Rio De Janeiro;Casa;Casa-2;3;231,36;concluido;694,08
+576;2025-07-03;209;Curitiba;Eletronicos;Eletronicos-4;5;2623,9;pendente;13119,5
+577;2025-11-28;144;Curitiba;Moda;Moda-8;5;322,35;pendente;1611,75
+578;2025-12-21;171;São Paulo;Casa;Casa-13;4;409,92;cancelado;1639,68
+579;2025-10-10;14;São Paulo;Casa;Casa-9;2;581,27;concluido;1162,54
+580;2025-11-21;181;Belo Horizonte;Moda;Moda-19;5;305,84;concluido;1529,1999999999998
+581;2025-05-31;115;Rio De Janeiro;Moda;Moda-3;2;386,49;pendente;772,98
+582;2025-07-13;11;Curitiba;Eletronicos;Eletronicos-9;5;903,08;concluido;4515,400000000001
+583;2025-01-03;85;Curitiba;Casa;Casa-5;1;189,11;concluido;189,11
+584;2025-11-17;158;Belo Horizonte;Eletronicos;Eletronicos-16;5;1717,96;concluido;8589,8
+585;2025-09-27;57;Rio De Janeiro;Casa;Casa-17;1;720,46;concluido;720,46
+586;2025-10-06;138;Curitiba;Esportes;Esportes-3;3;193,78;concluido;581,34
+587;2025-06-19;93;Belo Horizonte;Casa;Casa-7;5;505,62;concluido;2528,1
+588;2025-02-28;172;Belo Horizonte;Eletronicos;Eletronicos-15;2;2727,81;cancelado;5455,62
+589;2025-01-21;175;Belo Horizonte;Moda;Moda-13;1;178,92;concluido;178,92
+590;2025-01-13;234;Recife;Casa;Casa-12;5;734,37;concluido;3671,85
+591;2025-01-23;76;Rio De Janeiro;Esportes;Esportes-11;5;103,52;concluido;517,6
+592;2025-10-03;137;São Paulo;Moda;Moda-3;2;281,32;concluido;562,64
+593;2025-02-23;53;Recife;Esportes;Esportes-14;1;535,48;concluido;535,48
+594;2025-08-24;184;Belo Horizonte;Eletronicos;Eletronicos-2;1;358,76;concluido;358,76
+595;2025-10-13;19;Recife;Casa;Casa-8;3;402,41;concluido;1207,23
+596;2025-08-10;81;São Paulo;Esportes;Esportes-13;1;397,64;cancelado;397,64
+597;2025-10-27;12;São Paulo;Eletronicos;Eletronicos-12;5;452,49;cancelado;2262,45
+598;2025-11-07;23;Belo Horizonte;Casa;Casa-15;4;391,9;cancelado;1567,6
+599;2025-08-31;41;Recife;Eletronicos;Eletronicos-8;2;2278,25;concluido;4556,5
+600;2025-11-21;37;Belo Horizonte;Casa;Casa-12;1;524,96;concluido;524,96
+601;2025-03-05;11;São Paulo;Moda;Moda-19;5;181,87;concluido;909,35
+602;2025-06-06;54;Belo Horizonte;Eletronicos;Eletronicos-7;4;2731,04;concluido;10924,16
+603;2025-03-24;48;Rio De Janeiro;Moda;Moda-20;3;109,96;concluido;329,88
+604;2025-10-09;119;Recife;Eletronicos;Eletronicos-3;3;2064,3;concluido;6192,900000000001
+605;2025-04-12;186;Recife;Eletronicos;Eletronicos-16;3;1167,84;cancelado;3503,5199999999995
+606;2025-02-21;73;Recife;Moda;Moda-3;2;154,4;concluido;308,8
+607;2025-11-12;169;Belo Horizonte;Casa;Casa-19;2;535,06;concluido;1070,12
+608;2025-08-08;44;São Paulo;Casa;Casa-11;2;719,95;pendente;1439,9
+609;2025-05-22;216;Belo Horizonte;Esportes;Esportes-5;3;620,63;concluido;1861,8899999999999
+610;2025-07-03;199;Belo Horizonte;Esportes;Esportes-16;5;120,74;cancelado;603,6999999999999
+611;2025-05-24;220;Rio De Janeiro;Eletronicos;Eletronicos-18;2;900,22;cancelado;1800,44
+612;2025-02-08;229;São Paulo;Eletronicos;Eletronicos-17;1;2466,03;cancelado;2466,03
+613;2025-10-30;55;São Paulo;Esportes;Esportes-18;3;403,26;concluido;1209,78
+614;2025-12-01;199;Rio De Janeiro;Esportes;Esportes-12;4;195,15;cancelado;780,6
+615;2025-03-10;119;Recife;Casa;Casa-17;1;393,3;concluido;393,3
+616;2025-12-06;62;Recife;Eletronicos;Eletronicos-6;5;550,06;concluido;2750,2999999999997
+617;2025-10-17;243;Recife;Moda;Moda-5;4;378,1;concluido;1512,4
+618;2025-09-07;60;São Paulo;Moda;Moda-9;3;124,25;cancelado;372,75
+619;2025-09-23;233;Belo Horizonte;Moda;Moda-13;4;370,44;concluido;1481,76
+620;2025-11-29;83;São Paulo;Eletronicos;Eletronicos-17;3;2529,39;concluido;7588,17
+621;2025-07-12;168;Curitiba;Moda;Moda-12;5;275,2;concluido;1376,0
+622;2025-07-12;250;Rio De Janeiro;Casa;Casa-17;4;356,43;concluido;1425,72
+623;2025-09-04;228;Recife;Esportes;Esportes-1;5;623,32;concluido;3116,6000000000004
+624;2025-04-28;20;Recife;Moda;Moda-9;2;94,09;concluido;188,18
+625;2025-11-05;184;São Paulo;Casa;Casa-8;4;741,39;pendente;2965,56
+626;2025-09-04;173;Curitiba;Eletronicos;Eletronicos-16;2;1833,75;cancelado;3667,5
+627;2025-01-12;63;São Paulo;Esportes;Esportes-5;5;435,03;concluido;2175,1499999999996
+628;2025-10-21;38;São Paulo;Eletronicos;Eletronicos-6;3;2778,97;concluido;8336,91
+629;2025-11-03;249;Recife;Esportes;Esportes-1;3;665,72;concluido;1997,16
+630;2025-11-07;121;Curitiba;Esportes;Esportes-6;2;589,74;cancelado;1179,48
+631;2025-10-26;211;Rio De Janeiro;Moda;Moda-20;5;135,23;pendente;676,15
+632;2025-08-21;153;Recife;Casa;Casa-3;2;377,7;concluido;755,4
+633;2025-01-09;52;Recife;Eletronicos;Eletronicos-17;4;2505,57;cancelado;10022,28
+634;2025-04-01;122;Recife;Eletronicos;Eletronicos-20;1;2651,6;concluido;2651,6
+635;2025-02-17;124;Rio De Janeiro;Eletronicos;Eletronicos-20;5;2508,44;cancelado;12542,2
+636;2025-09-25;108;Belo Horizonte;Esportes;Esportes-2;5;328,82;concluido;1644,1
+637;2025-06-29;151;Recife;Esportes;Esportes-4;4;137,02;concluido;548,08
+638;2025-02-12;73;Recife;Moda;Moda-18;4;132,81;concluido;531,24
+639;2025-10-23;134;São Paulo;Eletronicos;Eletronicos-17;1;1218,84;concluido;1218,84
+640;2025-07-29;93;São Paulo;Casa;Casa-5;4;607,32;concluido;2429,28
+641;2025-10-02;109;Recife;Casa;Casa-12;5;291,47;cancelado;1457,3500000000001
+642;2025-04-15;106;Recife;Esportes;Esportes-18;4;166,17;concluido;664,68
+643;2025-05-10;79;Recife;Esportes;Esportes-12;4;528,26;cancelado;2113,04
+644;2025-04-28;115;Rio De Janeiro;Eletronicos;Eletronicos-4;2;1598,78;concluido;3197,56
+645;2025-03-24;100;São Paulo;Eletronicos;Eletronicos-3;2;1494,26;cancelado;2988,52
+646;2025-02-15;17;Belo Horizonte;Esportes;Esportes-8;3;102,03;concluido;306,09000000000003
+647;2025-07-25;158;Recife;Esportes;Esportes-10;5;87,35;concluido;436,75
+648;2025-08-13;3;Rio De Janeiro;Esportes;Esportes-17;3;176,59;cancelado;529,77
+649;2025-11-11;44;São Paulo;Moda;Moda-12;2;275,81;concluido;551,62
+650;2025-05-22;200;Curitiba;Eletronicos;Eletronicos-12;4;1305,54;concluido;5222,16
+651;2025-12-27;18;São Paulo;Eletronicos;Eletronicos-18;3;2219,5;concluido;6658,5
+652;2025-06-27;247;Belo Horizonte;Casa;Casa-8;5;868,97;concluido;4344,85
+653;2025-10-22;2;Belo Horizonte;Esportes;Esportes-6;4;379,05;concluido;1516,2
+654;2025-09-15;76;Belo Horizonte;Eletronicos;Eletronicos-4;5;2876,62;concluido;14383,099999999999
+655;2025-12-22;114;Curitiba;Casa;Casa-19;4;706,77;concluido;2827,08
+656;2025-12-15;118;Recife;Esportes;Esportes-1;4;125,57;concluido;502,28
+657;2025-11-21;202;Rio De Janeiro;Esportes;Esportes-8;3;318,08;concluido;954,24
+658;2025-12-25;214;Belo Horizonte;Eletronicos;Eletronicos-8;3;415,08;cancelado;1245,24
+659;2025-02-08;142;Rio De Janeiro;Casa;Casa-16;3;356,97;cancelado;1070,91
+660;2025-04-04;243;Rio De Janeiro;Casa;Casa-16;2;257,28;concluido;514,56
+661;2025-04-16;59;Rio De Janeiro;Casa;Casa-8;5;359,06;concluido;1795,3
+662;2025-02-10;174;Curitiba;Eletronicos;Eletronicos-20;1;2328,1;concluido;2328,1
+663;2025-09-04;96;Recife;Eletronicos;Eletronicos-11;4;2709,65;cancelado;10838,6
+664;2025-09-09;47;Recife;Casa;Casa-9;4;246,56;cancelado;986,24
+665;2025-01-28;135;Curitiba;Moda;Moda-16;5;51,72;concluido;258,6
+666;2025-12-18;199;Rio De Janeiro;Esportes;Esportes-15;1;503,86;concluido;503,86
+667;2025-12-19;3;São Paulo;Casa;Casa-7;4;548,05;concluido;2192,2
+668;2025-11-10;221;Belo Horizonte;Casa;Casa-6;5;280,79;concluido;1403,95
+669;2025-11-10;88;Belo Horizonte;Esportes;Esportes-6;4;325,56;concluido;1302,24
+670;2025-07-06;219;Curitiba;Casa;Casa-9;4;211,11;concluido;844,44
+671;2025-02-21;185;Belo Horizonte;Moda;Moda-8;5;195,6;concluido;978,0
+672;2025-03-16;205;Rio De Janeiro;Moda;Moda-16;1;103,58;concluido;103,58
+673;2025-11-19;133;Recife;Moda;Moda-11;4;148,01;concluido;592,04
+674;2025-07-23;26;Rio De Janeiro;Eletronicos;Eletronicos-2;2;2469,38;concluido;4938,76
+675;2025-08-19;191;Belo Horizonte;Eletronicos;Eletronicos-9;3;1176,87;concluido;3530,6099999999997
+676;2025-06-26;6;Curitiba;Casa;Casa-4;3;788,59;cancelado;2365,77
+677;2025-10-23;148;Recife;Moda;Moda-6;3;167,84;cancelado;503,52
+678;2025-08-17;228;São Paulo;Esportes;Esportes-13;5;236,24;cancelado;1181,2
+679;2025-03-27;164;Belo Horizonte;Moda;Moda-14;5;245,79;concluido;1228,95
+680;2025-03-24;88;Rio De Janeiro;Eletronicos;Eletronicos-11;3;2011,09;pendente;6033,2699999999995
+681;2025-11-06;166;Curitiba;Casa;Casa-9;4;716,02;concluido;2864,08
+682;2025-07-31;43;Rio De Janeiro;Esportes;Esportes-1;2;523,05;cancelado;1046,1
+683;2025-12-25;192;São Paulo;Casa;Casa-7;2;393,52;concluido;787,04
+684;2025-08-31;141;São Paulo;Eletronicos;Eletronicos-1;4;1643,35;concluido;6573,4
+685;2025-05-15;159;Rio De Janeiro;Eletronicos;Eletronicos-3;4;1031,71;concluido;4126,84
+686;2025-08-15;161;Rio De Janeiro;Casa;Casa-5;5;764,35;concluido;3821,75
+687;2025-12-06;92;Belo Horizonte;Eletronicos;Eletronicos-16;4;2928,7;concluido;11714,8
+688;2025-10-08;114;Rio De Janeiro;Casa;Casa-18;2;556,3;concluido;1112,6
+689;2025-09-26;164;Recife;Esportes;Esportes-10;3;363,07;concluido;1089,21
+690;2025-08-15;79;Belo Horizonte;Eletronicos;Eletronicos-14;3;593,79;concluido;1781,37
+691;2025-09-25;209;Rio De Janeiro;Eletronicos;Eletronicos-12;3;1487,21;concluido;4461,63
+692;2025-09-02;77;São Paulo;Esportes;Esportes-14;3;438,05;concluido;1314,15
+693;2025-04-07;106;Recife;Casa;Casa-14;4;269,91;pendente;1079,64
+694;2025-07-13;57;Belo Horizonte;Esportes;Esportes-3;4;456,46;concluido;1825,84
+695;2025-05-26;167;Recife;Casa;Casa-9;4;217,92;concluido;871,68
+696;2025-03-11;75;São Paulo;Moda;Moda-15;5;203,0;pendente;1015,0
+697;2025-04-07;83;São Paulo;Esportes;Esportes-5;1;680,32;concluido;680,32
+698;2025-02-22;73;Belo Horizonte;Moda;Moda-5;4;301,76;concluido;1207,04
+699;2025-03-19;4;Curitiba;Eletronicos;Eletronicos-7;3;1347,69;concluido;4043,07
+700;2025-08-26;179;São Paulo;Casa;Casa-11;1;768,58;concluido;768,58
+701;2025-05-17;199;Curitiba;Eletronicos;Eletronicos-3;5;1489,92;concluido;7449,6
+702;2025-07-15;213;São Paulo;Casa;Casa-4;2;383,23;concluido;766,46
+703;2025-01-18;51;Curitiba;Moda;Moda-4;5;279,76;concluido;1398,8
+704;2025-07-19;175;Belo Horizonte;Esportes;Esportes-11;2;458,96;concluido;917,92
+705;2025-05-10;124;Belo Horizonte;Eletronicos;Eletronicos-7;3;2679,43;cancelado;8038,289999999999
+706;2025-02-27;61;Curitiba;Moda;Moda-11;1;100,25;concluido;100,25
+707;2025-07-22;203;Rio De Janeiro;Eletronicos;Eletronicos-1;1;1806,07;pendente;1806,07
+708;2025-12-19;153;Rio De Janeiro;Esportes;Esportes-12;1;211,67;concluido;211,67
+709;2025-12-18;159;Belo Horizonte;Eletronicos;Eletronicos-2;1;1163,23;concluido;1163,23
+710;2025-03-06;125;Rio De Janeiro;Eletronicos;Eletronicos-11;5;2397,4;concluido;11987,0
+711;2025-04-09;6;Curitiba;Esportes;Esportes-12;2;212,95;concluido;425,9
+712;2025-12-28;113;Recife;Esportes;Esportes-10;5;503,07;concluido;2515,35
+713;2025-10-06;90;Belo Horizonte;Moda;Moda-15;3;352,36;cancelado;1057,08
+714;2025-02-05;136;Rio De Janeiro;Moda;Moda-15;3;334,99;concluido;1004,97
+715;2025-08-21;1;Recife;Casa;Casa-13;2;801,66;cancelado;1603,32
+716;2025-11-14;62;Belo Horizonte;Casa;Casa-3;5;748,0;concluido;3740,0
+717;2025-10-10;40;Recife;Esportes;Esportes-10;3;316,37;concluido;949,11
+718;2025-02-19;134;São Paulo;Eletronicos;Eletronicos-2;2;659,12;concluido;1318,24
+719;2025-02-24;125;Rio De Janeiro;Moda;Moda-4;1;245,56;concluido;245,56
+720;2025-09-27;160;Recife;Esportes;Esportes-9;1;288,13;cancelado;288,13
+721;2025-01-07;239;Rio De Janeiro;Eletronicos;Eletronicos-16;1;1483,97;cancelado;1483,97
+722;2025-07-04;143;Curitiba;Eletronicos;Eletronicos-12;1;2497,38;concluido;2497,38
+723;2025-02-06;214;Belo Horizonte;Eletronicos;Eletronicos-3;2;2887,67;concluido;5775,34
+724;2025-04-29;137;Curitiba;Eletronicos;Eletronicos-7;2;1649,65;concluido;3299,3
+725;2025-10-13;192;Recife;Moda;Moda-14;1;315,86;cancelado;315,86
+726;2025-12-12;118;Curitiba;Casa;Casa-4;2;725,67;concluido;1451,34
+727;2025-09-16;87;Rio De Janeiro;Esportes;Esportes-18;5;337,96;concluido;1689,8
+728;2025-10-09;84;Belo Horizonte;Casa;Casa-14;4;753,97;concluido;3015,88
+729;2025-10-16;140;Rio De Janeiro;Moda;Moda-13;5;373,41;concluido;1867,0500000000002
+730;2025-08-20;115;Curitiba;Casa;Casa-1;1;885,68;cancelado;885,68
+731;2025-09-23;35;Belo Horizonte;Eletronicos;Eletronicos-1;3;2955,52;concluido;8866,56
+732;2025-01-12;198;Belo Horizonte;Casa;Casa-18;5;527,31;cancelado;2636,5499999999997
+733;2025-02-18;10;Curitiba;Moda;Moda-12;2;89,83;concluido;179,66
+734;2025-04-30;66;Belo Horizonte;Moda;Moda-3;5;183,93;concluido;919,6500000000001
+735;2025-06-16;203;Curitiba;Eletronicos;Eletronicos-6;4;2503,26;pendente;10013,04
+736;2025-11-01;165;Belo Horizonte;Eletronicos;Eletronicos-2;5;1237,41;concluido;6187,05
+737;2025-06-28;226;Curitiba;Casa;Casa-14;1;790,62;concluido;790,62
+738;2025-11-21;200;Curitiba;Eletronicos;Eletronicos-2;3;1644,49;concluido;4933,47
+739;2025-06-17;129;Rio De Janeiro;Moda;Moda-5;1;282,51;concluido;282,51
+740;2025-11-01;148;Recife;Esportes;Esportes-3;2;330,76;concluido;661,52
+741;2025-03-09;87;São Paulo;Moda;Moda-16;5;308,31;concluido;1541,55
+742;2025-05-15;22;Curitiba;Esportes;Esportes-17;4;552,99;concluido;2211,96
+743;2025-09-04;144;Rio De Janeiro;Moda;Moda-16;4;274,81;concluido;1099,24
+744;2025-05-05;19;Belo Horizonte;Moda;Moda-14;3;286,51;cancelado;859,53
+745;2025-02-27;172;Curitiba;Eletronicos;Eletronicos-14;3;1142,68;concluido;3428,04
+746;2025-11-01;168;São Paulo;Casa;Casa-10;2;889,63;cancelado;1779,26
+747;2025-11-16;38;Curitiba;Esportes;Esportes-2;2;179,8;concluido;359,6
+748;2025-02-13;29;São Paulo;Moda;Moda-8;5;373,62;concluido;1868,1
+749;2025-06-25;178;São Paulo;Eletronicos;Eletronicos-10;4;1492,89;concluido;5971,56
+750;2025-10-03;55;Rio De Janeiro;Moda;Moda-18;5;310,13;concluido;1550,65
+751;2025-11-15;187;Rio De Janeiro;Esportes;Esportes-1;4;428,95;cancelado;1715,8
+752;2025-05-11;44;São Paulo;Eletronicos;Eletronicos-10;2;2399,19;cancelado;4798,38
+753;2025-01-28;120;São Paulo;Casa;Casa-3;4;614,71;cancelado;2458,84
+754;2025-02-25;5;Belo Horizonte;Casa;Casa-13;2;883,03;concluido;1766,06
+755;2025-06-11;125;Recife;Eletronicos;Eletronicos-18;1;681,29;concluido;681,29
+756;2025-10-15;238;São Paulo;Esportes;Esportes-2;2;649,48;concluido;1298,96
+757;2025-09-08;101;Rio De Janeiro;Casa;Casa-1;3;634,82;concluido;1904,46
+758;2025-05-01;129;Belo Horizonte;Casa;Casa-2;3;798,09;concluido;2394,27
+759;2025-04-26;39;Belo Horizonte;Casa;Casa-13;2;133,75;concluido;267,5
+760;2025-08-02;62;Recife;Moda;Moda-5;4;389,39;cancelado;1557,56
+761;2025-08-18;139;Rio De Janeiro;Casa;Casa-7;2;548,07;cancelado;1096,14
+762;2025-03-12;80;Recife;Moda;Moda-5;4;398,45;concluido;1593,8
+763;2025-06-12;18;Recife;Moda;Moda-18;1;106,29;concluido;106,29
+764;2025-06-13;226;Curitiba;Eletronicos;Eletronicos-14;3;1412,56;cancelado;4237,68
+765;2025-03-19;200;Rio De Janeiro;Casa;Casa-4;2;215,19;cancelado;430,38
+766;2025-11-07;146;Recife;Casa;Casa-8;5;255,03;cancelado;1275,15
+767;2025-07-03;21;Curitiba;Eletronicos;Eletronicos-5;5;2561,49;concluido;12807,449999999999
+768;2025-04-05;219;Curitiba;Casa;Casa-16;4;175,51;concluido;702,04
+769;2025-01-17;105;São Paulo;Moda;Moda-9;4;120,12;cancelado;480,48
+770;2025-04-15;17;Rio De Janeiro;Moda;Moda-15;5;216,38;concluido;1081,9
+771;2025-05-07;110;Curitiba;Esportes;Esportes-2;5;527,97;concluido;2639,8500000000004
+772;2025-07-21;157;Recife;Casa;Casa-20;5;501,19;pendente;2505,95
+773;2025-09-24;28;Curitiba;Eletronicos;Eletronicos-15;1;2651,67;concluido;2651,67
+774;2025-01-21;143;Curitiba;Esportes;Esportes-17;1;173,4;concluido;173,4
+775;2025-06-05;199;Belo Horizonte;Esportes;Esportes-15;2;324,6;cancelado;649,2
+776;2025-12-20;133;Rio De Janeiro;Eletronicos;Eletronicos-15;4;407,76;concluido;1631,04
+777;2025-04-03;200;Recife;Eletronicos;Eletronicos-18;2;1270,24;concluido;2540,48
+778;2025-01-13;46;Curitiba;Esportes;Esportes-19;2;623,66;concluido;1247,32
+779;2025-06-15;178;Rio De Janeiro;Casa;Casa-4;1;155,9;concluido;155,9
+780;2025-02-13;135;Curitiba;Casa;Casa-17;5;857,79;concluido;4288,95
+781;2025-01-23;197;Rio De Janeiro;Esportes;Esportes-11;5;616,35;concluido;3081,75
+782;2025-03-16;46;São Paulo;Moda;Moda-14;3;151,43;concluido;454,29
+783;2025-11-17;47;São Paulo;Casa;Casa-5;2;62,97;concluido;125,94
+784;2025-08-23;128;Curitiba;Eletronicos;Eletronicos-18;1;1882,75;concluido;1882,75
+785;2025-04-22;151;Curitiba;Moda;Moda-15;4;199,08;cancelado;796,32
+786;2025-05-06;226;Recife;Eletronicos;Eletronicos-9;5;1941,61;concluido;9708,05
+787;2025-04-05;38;São Paulo;Eletronicos;Eletronicos-12;1;564,32;concluido;564,32
+788;2025-06-19;236;São Paulo;Casa;Casa-2;1;410,24;concluido;410,24
+789;2025-12-11;73;Recife;Moda;Moda-20;5;323,43;concluido;1617,15
+790;2025-10-24;93;São Paulo;Esportes;Esportes-3;3;259,83;concluido;779,49
+791;2025-08-07;216;Recife;Eletronicos;Eletronicos-3;3;1491,83;concluido;4475,49
+792;2025-06-18;135;Curitiba;Casa;Casa-17;2;644,5;cancelado;1289,0
+793;2025-02-25;147;Recife;Eletronicos;Eletronicos-3;4;2213,61;cancelado;8854,44
+794;2025-08-07;156;Belo Horizonte;Casa;Casa-9;5;543,12;cancelado;2715,6
+795;2025-03-08;158;Recife;Casa;Casa-16;5;672,52;concluido;3362,6
+796;2025-04-03;227;Recife;Esportes;Esportes-8;3;686,52;concluido;2059,56
+797;2025-01-13;120;São Paulo;Eletronicos;Eletronicos-7;5;2997,11;concluido;14985,550000000001
+798;2025-06-20;90;Recife;Eletronicos;Eletronicos-7;1;1975,76;pendente;1975,76
+799;2025-05-11;203;São Paulo;Casa;Casa-10;3;485,62;concluido;1456,8600000000001
+800;2025-02-28;176;Belo Horizonte;Eletronicos;Eletronicos-11;4;2214,53;cancelado;8858,12
